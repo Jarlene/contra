@@ -1,6 +1,6 @@
 ---
 name: ai-requirements
-description: 魂斗罗 Web 版（contra）TR1 用户需求规格说明书 — 目标用户、用户场景、业务规则、验收标准，含 4 个价值根特性与 17 条 REQ 需求清单
+description: 魂斗罗 Web 版（contra）TR1 用户需求规格说明书 — 目标用户、用户场景、业务规则、验收标准，含 4 个价值根特性与 18 条 REQ 需求清单
 phase: requirements
 type: deliverable
 stage: TR1
@@ -60,7 +60,7 @@ updated: 2026-08-02
 | 规划经理 | 待填写（评审后由项目负责人补充） |
 | 检视时间 | 2026-08-02 |
 | 产线 | 单机游戏（Web 端） |
-| 配套文档 | 用户故事清单见 `docs/requirements/user-stories.md`（US-001 ~ US-017，与 REQ-001 ~ REQ-017 一一对应） |
+| 配套文档 | 用户故事清单见 `docs/requirements/user-stories.md`（US-001 ~ US-018，与 REQ-001 ~ REQ-018 一一对应） |
 
 ---
 
